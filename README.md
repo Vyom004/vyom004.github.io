@@ -37,11 +37,17 @@ Roughly 48 hours from brief to three visual directions, about a week to a finish
 
 ## About this repo
 
-The portfolio site itself — a single self-contained `index.html`, no build step and no
+The portfolio site itself — plain HTML, CSS and JavaScript, no build step and no
 dependencies. Published with GitHub Pages at https://vyom004.github.io
 
-Fonts load from Google Fonts; everything else is inline. The colour palette and dark-mode
-variants are CSS custom properties in the `:root` blocks at the top of the `<style>` section.
+- `index.html` — all the page content and links
+- `styles.css` — layout and motion; the colour palette is in the `:root` block at the top
+- `main.js` — the intro countdown, scroll animations, parallax, the pinned "four worlds"
+  sequence, custom cursor and the photo / showreel viewer
+- `media/` — the showreel (`reel.mp4`) and every image on the page
+
+Fonts load from Google Fonts. Visitors who turn on "reduce motion" on their device get a
+still version of the page with no intro, parallax or looping animation.
 
 Work links point at folders rather than individual files, so new work added to a folder
 appears on the site with no code change.

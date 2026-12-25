@@ -2,614 +2,215 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="AI Filmmaker and Creative Director. Cinematic film, AI professional photography, AAA game-style animation, hyperrealistic character work and original music in Hindi and English — written, directed, scored and cut end to end.">
-<meta name="author" content="Vyomesh Singh Bisht">
-<meta name="theme-color" content="#0E6B6E">
-
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Vyomesh Singh Bisht — AI Filmmaker &amp; Creative Director">
-<meta property="og:description" content="AI Filmmaker and Creative Director. Cinematic film, AI professional photography, AAA game-style animation, hyperrealistic character work and original music in Hindi and English — written, directed, scored and cut end to end.">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Vyomesh Singh Bisht — AI Filmmaker &amp; Creative Director">
-<meta name="twitter:description" content="AI Filmmaker and Creative Director. Cinematic film, AI professional photography, AAA game-style animation, hyperrealistic character work and original music in Hindi and English — written, directed, scored and cut end to end.">
-
-<title>Vyomesh Singh Bisht</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vyomesh Singh Bisht — AI Filmmaker & Creative Director</title>
+<meta name="description" content="Selected brand films, microdramas, cinematic animation, AI photography and music by Vyomesh Singh Bisht, Delhi NCR.">
+<meta name="theme-color" content="#0c0b09">
+<link rel="canonical" href="https://vyom004.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vyom004.github.io/">
+<meta property="og:title" content="Vyomesh Singh Bisht — AI Filmmaker & Creative Director">
+<meta property="og:description" content="Brand films, microdramas, game cinematics, AI photography and original music.">
+<meta property="og:image" content="https://vyom004.github.io/media/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c0b09'/%3E%3Ctext x='8' y='45' font-family='Georgia,serif' font-size='34' fill='%23f3ecdf'%3EV%3C/text%3E%3Ccircle cx='46' cy='42' r='5' fill='%23ffb45e'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-
-<style>
-  :root {
-    --ground:   #F1F2F4;
-    --surface:  #FFFFFF;
-    --ink:      #0C0F12;
-    --ink-2:    #4A5560;
-    --ink-3:    #79838D;
-    --rule:     #D8DCE0;
-    --rule-2:   #E7EAEC;
-    --accent:   #0E6B6E;
-    --accent-bg:#E0EDED;
-  }
-
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --ground:   #0A0D0F;
-      --surface:  #12171A;
-      --ink:      #EAEDEF;
-      --ink-2:    #A3AEB6;
-      --ink-3:    #76838B;
-      --rule:     #232B30;
-      --rule-2:   #1A2125;
-      --accent:   #49B3AE;
-      --accent-bg:#10282A;
-    }
-  }
-  :root[data-theme="dark"] {
-    --ground:   #0A0D0F;
-    --surface:  #12171A;
-    --ink:      #EAEDEF;
-    --ink-2:    #A3AEB6;
-    --ink-3:    #76838B;
-    --rule:     #232B30;
-    --rule-2:   #1A2125;
-    --accent:   #49B3AE;
-    --accent-bg:#10282A;
-  }
-
-  * { box-sizing: border-box; }
-
-  body {
-    background: var(--ground);
-    color: var(--ink);
-    font-family: "Archivo", "Helvetica Neue", Arial, sans-serif;
-    font-size: 15px;
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  .sheet {
-    max-width: 880px;
-    margin: 0 auto;
-    padding: 0 28px 90px;
-  }
-
-  a { color: var(--accent); text-underline-offset: 2px; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-  /* ---- header ---- */
-
-  header {
-    padding: 62px 0 26px;
-    border-bottom: 3px solid var(--ink);
-  }
-
-  .avail {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-family: "IBM Plex Mono", ui-monospace, monospace;
-    font-size: 11px;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    color: var(--accent);
-    background: var(--accent-bg);
-    padding: 5px 11px;
-    margin-bottom: 22px;
-  }
-  .dot {
-    width: 6px; height: 6px; border-radius: 50%;
-    background: var(--accent); flex: none;
-  }
-
-  h1 {
-    font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
-    font-weight: 800;
-    font-size: clamp(38px, 6.6vw, 60px);
-    line-height: .98;
-    letter-spacing: -.035em;
-    margin: 0;
-    text-wrap: balance;
-  }
-
-  .role {
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-weight: 600;
-    font-size: clamp(15px, 2.2vw, 18px);
-    letter-spacing: -.005em;
-    color: var(--accent);
-    margin: 12px 0 0;
-  }
-
-  .pitch {
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-weight: 600;
-    font-size: clamp(19px, 3vw, 25px);
-    line-height: 1.28;
-    letter-spacing: -.022em;
-    color: var(--ink);
-    max-width: 24ch;
-    margin: 26px 0 0;
-    text-wrap: balance;
-  }
-
-  .sub {
-    font-size: 16px;
-    line-height: 1.55;
-    color: var(--ink-2);
-    max-width: 58ch;
-    margin: 16px 0 0;
-  }
-
-  .contact-bar {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 26px;
-    margin-top: 26px;
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 12px;
-    color: var(--ink-2);
-  }
-  .contact-bar a { text-decoration: none; }
-  .contact-bar a:hover { text-decoration: underline; }
-
-  /* ---- generic section ---- */
-
-  section { margin-top: 46px; }
-
-  h2 {
-    font-family: "IBM Plex Mono", monospace;
-    font-weight: 500;
-    font-size: 10.5px;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-    margin: 0 0 16px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid var(--rule);
-  }
-
-  /* ---- capability grid ---- */
-
-  .deliverables {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 1px;
-    background: var(--rule);
-    border: 1px solid var(--rule);
-  }
-  .deliv {
-    background: var(--surface);
-    padding: 20px 22px 22px;
-  }
-  .deliv h3 {
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-weight: 600;
-    font-size: 16.5px;
-    letter-spacing: -.014em;
-    margin: 0 0 7px;
-    text-wrap: balance;
-  }
-  .deliv p {
-    margin: 0;
-    font-size: 13.5px;
-    line-height: 1.55;
-    color: var(--ink-2);
-  }
-  .deliv .tags {
-    display: block;
-    margin-top: 12px;
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 10.5px;
-    letter-spacing: .05em;
-    color: var(--accent);
-    line-height: 1.6;
-  }
-
-  /* ---- speed strip ---- */
-
-  .speed {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
-    gap: 24px 30px;
-    padding: 22px 0 4px;
-  }
-  .speed-item .n {
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-weight: 800;
-    font-size: 29px;
-    line-height: 1;
-    letter-spacing: -.03em;
-    font-variant-numeric: tabular-nums;
-    display: block;
-  }
-  .speed-item .d {
-    font-size: 13.5px;
-    color: var(--ink-2);
-    margin-top: 8px;
-    line-height: 1.5;
-  }
-
-  /* ---- work list ---- */
-
-  .work { border-top: 1px solid var(--rule); }
-  .work-item {
-    display: grid;
-    grid-template-columns: 1fr 195px;
-    gap: 8px 28px;
-    padding: 20px 0;
-    border-bottom: 1px solid var(--rule-2);
-    align-items: start;
-  }
-  @media (max-width: 680px) {
-    .work-item { grid-template-columns: 1fr; }
-  }
-  .work-item h3 {
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-weight: 600;
-    font-size: 17.5px;
-    letter-spacing: -.016em;
-    margin: 0 0 5px;
-  }
-  .work-item p { margin: 0; font-size: 14px; color: var(--ink-2); max-width: 58ch; }
-  .work-meta { display: flex; flex-direction: column; gap: 8px; }
-  .proves {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 11px;
-    letter-spacing: .04em;
-    color: var(--accent);
-    background: var(--accent-bg);
-    padding: 4px 8px;
-    align-self: start;
-    line-height: 1.4;
-  }
-  .stack {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 11px;
-    color: var(--ink-3);
-    line-height: 1.5;
-  }
-  .view {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 11.5px;
-    letter-spacing: .04em;
-    white-space: nowrap;
-  }
-
-  /* ---- capability rows ---- */
-
-  .caps { border-top: 1px solid var(--rule); }
-  .cap-row {
-    display: grid;
-    grid-template-columns: 172px 1fr;
-    gap: 4px 26px;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--rule-2);
-  }
-  @media (max-width: 560px) { .cap-row { grid-template-columns: 1fr; } }
-  .cap-row dt {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 11px;
-    letter-spacing: .06em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-    padding-top: 2px;
-  }
-  .cap-row dd { margin: 0; font-size: 14px; color: var(--ink-2); }
-
-  /* ---- engagement ---- */
-
-  .terms {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-    gap: 22px 32px;
-    padding-top: 4px;
-  }
-  .term .k {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 10.5px;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-    display: block;
-    margin-bottom: 6px;
-  }
-  .term .v { font-size: 14.5px; color: var(--ink-2); line-height: 1.55; }
-  .term .v b { color: var(--ink); font-weight: 600; }
-
-  /* ---- closing statement ---- */
-
-  .statement {
-    margin-top: 46px;
-    padding: 30px 0 0;
-    border-top: 1px solid var(--rule);
-  }
-  .statement p {
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-weight: 600;
-    font-size: clamp(18px, 2.6vw, 22px);
-    line-height: 1.35;
-    letter-spacing: -.018em;
-    color: var(--ink);
-    max-width: 38ch;
-    margin: 0;
-    text-wrap: balance;
-  }
-  .statement .body {
-    font-family: "Archivo", sans-serif;
-    font-weight: 400;
-    font-size: 15.5px;
-    line-height: 1.6;
-    letter-spacing: 0;
-    color: var(--ink-2);
-    max-width: 62ch;
-    margin-top: 16px;
-  }
-
-  footer {
-    margin-top: 40px;
-    padding-top: 24px;
-    border-top: 3px solid var(--ink);
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 14px 30px;
-  }
-  footer .cta {
-    font-family: "Bricolage Grotesque", sans-serif;
-    font-weight: 600;
-    font-size: 19px;
-    letter-spacing: -.016em;
-    margin: 0;
-    max-width: 30ch;
-  }
-  footer .reach {
-    font-family: "IBM Plex Mono", monospace;
-    font-size: 12.5px;
-    color: var(--ink-2);
-    text-align: right;
-    line-height: 1.7;
-  }
-  footer .reach a { text-decoration: none; }
-  footer .reach a:hover { text-decoration: underline; }
-  @media (max-width: 560px) { footer .reach { text-align: left; } }
-
-  @media print {
-    body { background: #fff; }
-    .sheet { padding-top: 0; }
-    header { padding-top: 20px; }
-  }
-</style>
-
-<style>
-  :root { color-scheme: light dark; }
-  html { -webkit-text-size-adjust: 100%; }
-  body { margin: 0; }
-  img { max-width: 100%; height: auto; }
-  [hidden] { display: none !important; }
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
-  }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="preload" as="image" href="media/hero.jpg">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js','pre');setTimeout(function(){document.documentElement.classList.add('loaded')},4500)</script>
+<script src="main.js" defer></script>
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><b></b></div>
+<div class="cursor" aria-hidden="true"><span></span></div>
 
-<div class="sheet">
+<header class="site-head">
+  <a href="#top" class="mark magnetic" aria-label="Vyomesh Singh Bisht, back to top">VSB<b>.</b></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#work"><span>01</span>Brand films</a>
+    <a href="#stills"><span>02</span>Stills</a>
+    <a href="#worlds"><span>03</span>Worlds</a>
+    <a href="#archive"><span>04</span>Archive</a>
+  </nav>
+  <a href="#contact" class="pill magnetic"><span>Get in touch</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu"><i></i><i></i><span class="sr">Menu</span></button>
+</header>
 
-  <header>
-    <span class="avail"><span class="dot"></span>Open to freelance &amp; contract projects</span>
-    <h1>Vyomesh Singh Bisht</h1>
-    <p class="role">AI Filmmaker &amp; Creative Director — film, photography, animation, music</p>
-    <p class="pitch">Give me a brief and a deadline. I'll give you a finished film.</p>
-    <p class="sub">Written, directed, shot, scored and cut — by one person, with a pipeline built to hold a character, a world and a tone consistent from the first frame to the last. I don't hand over clips. I hand over work that's ready to run.</p>
-    <div class="contact-bar">
-      <span>Delhi NCR · working remotely across India</span>
-      <a href="mailto:Vyomeshsinghbisht@gmail.com">Vyomeshsinghbisht@gmail.com</a>
-      <a href="tel:+919058933379">+91 90589 33379</a>
-      <a href="https://www.linkedin.com/in/vyom004">linkedin.com/in/vyom004</a>
-    </div>
-  </header>
-
-  <section>
-    <h2>What I make</h2>
-    <div class="deliverables">
-
-      <div class="deliv">
-        <h3>Cinematic film &amp; brand storytelling</h3>
-        <p>Brand films, campaign spots, shorts and episodic work. I set the creative vision, then own every stage of it — script, visual language, shot design, direction, grade, final cut.</p>
-        <span class="tags">brand films · ads · shorts · series · title sequences</span>
-      </div>
-
-      <div class="deliv">
-        <h3>AI professional photography</h3>
-        <p>Photographic-grade imagery for portrait, product, fashion and editorial. Skin, fabric, metal, glass and light behave the way a camera renders them — full campaign sets built without a studio day, a permit or a reshoot.</p>
-        <span class="tags">portrait · product · fashion · editorial · on-model catalogue</span>
-      </div>
-
-      <div class="deliv">
-        <h3>AAA game-style animation</h3>
-        <p>Cinematic animation in the register of a AAA title — the environmental scale, atmospheric lighting and restrained performance of a Final Fantasy-class cutscene, directed for story rather than spectacle.</p>
-        <span class="tags">game &amp; app promos · trailers · stylised brand worlds</span>
-      </div>
-
-      <div class="deliv">
-        <h3>Hyperrealistic character &amp; identity</h3>
-        <p>One face, one wardrobe, one light — held across an entire campaign. Consistency is where most AI work falls apart, so it's the part I build systems for: an identity locked, documented and reusable months later.</p>
-        <span class="tags">brand faces · recurring characters · campaign continuity</span>
-      </div>
-
-      <div class="deliv">
-        <h3>Original music — Hindi &amp; English</h3>
-        <p>I write and produce original songs and background scores in both Hindi and English. My own lyrics, melody, mood and arrangement — written to the cut, not pulled from a library. A film leaves here already scored.</p>
-        <span class="tags">brand anthems · title tracks · background score · jingles</span>
-      </div>
-
-      <div class="deliv">
-        <h3>Voice, sound &amp; final post</h3>
-        <p>Directed voice-over in multiple languages, sound design, and the final mix and grade. Delivered in every ratio a campaign needs, ready for the platform it's going to.</p>
-        <span class="tags">voice direction · sound design · grade · 16:9 · 9:16 · 1:1 · 4:5</span>
-      </div>
-
-    </div>
-  </section>
-
-  <section>
-    <h2>How it moves</h2>
-    <div class="speed">
-      <div class="speed-item">
-        <span class="n">48 hrs</span>
-        <span class="d">From brief to three visual directions you can look at, rather than read about.</span>
-      </div>
-      <div class="speed-item">
-        <span class="n">~1 week</span>
-        <span class="d">Brief to a delivered film — scored, graded, and cut for every placement.</span>
-      </div>
-      <div class="speed-item">
-        <span class="n">One pipeline</span>
-        <span class="d">Direction, visuals, music, sound and edit in one pair of hands. No crew call, no studio day, no reshoot.</span>
-      </div>
-      <div class="speed-item">
-        <span class="n">Same week</span>
-        <span class="d">Revisions happen at the prompt and the timeline — a note on Tuesday is a new cut on Wednesday.</span>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Selected work</h2>
-    <div class="work">
-
-      <div class="work-item">
-        <div>
-          <h3>Advertising</h3>
-          <p>Perfume and real estate — product and property films made without a shoot. Bottle, liquid, glass and architecture rendered to advertising standard, cut and scored for placement.</p>
-        </div>
-        <div class="work-meta">
-          <span class="proves">Proves commercial delivery</span>
-          <span class="stack">Concept · direction · grade · original score</span>
-          <a class="view" href="https://drive.google.com/drive/folders/1flmjZUaCJyvQd__WQRTTTPNYGkefBwsJ">View 2 films →</a>
-        </div>
-      </div>
-
-
-      <div class="work-item">
-        <div>
-          <h3>Animated Series</h3>
-          <p>The Midnight Bar and 60-Day Favor — episodic work directed in a AAA game-cinematic register, holding character, world and tone steady across a full running time.</p>
-        </div>
-        <div class="work-meta">
-          <span class="proves">Proves directed tone at length</span>
-          <span class="stack">Seedance 2.0 · Google Flow · DaVinci Resolve</span>
-          <a class="view" href="https://drive.google.com/drive/folders/1Bn51CqHgwaPZX9HK6AI8cNwR-FiQRZSD">View series →</a>
-        </div>
-      </div>
-
-
-      <div class="work-item">
-        <div>
-          <h3>Cinematic Shorts</h3>
-          <p>Destiny, The Better Angle, The Zombie King and Under the Wolf Moon. Four shorts, each built on its own world, carried by atmosphere and continuity rather than exposition.</p>
-        </div>
-        <div class="work-meta">
-          <span class="proves">Proves range and world-building</span>
-          <span class="stack">Google Flow · Higgsfield · Seedance 2.0</span>
-          <a class="view" href="https://drive.google.com/drive/folders/1iCkxv7xiySloLws-HSjxq3V-Nl-3YXwY">View 4 films →</a>
-        </div>
-      </div>
-
-
-      <div class="work-item">
-        <div>
-          <h3>Original Music</h3>
-          <p>Black Myth — Melting Slow, and One Way Ticket. Original tracks written end to end — lyrics, melody, arrangement and mix — with the films built around them.</p>
-        </div>
-        <div class="work-meta">
-          <span class="proves">Proves score written to picture</span>
-          <span class="stack">Original writing · arrangement · mix · direction</span>
-          <a class="view" href="https://drive.google.com/drive/folders/1AkJ2hSI7Y7CJeyBXRdclUtMKNr-F_I7k">View music →</a>
-        </div>
-      </div>
-
-
-      <div class="work-item">
-        <div>
-          <h3>Character &amp; Identity</h3>
-          <p>One photorealistic character carried across 47 frames of styled occasions and environments — candid, formal and editorial — holding identity, wardrobe and lighting in every single one.</p>
-        </div>
-        <div class="work-meta">
-          <span class="proves">Proves campaign consistency</span>
-          <span class="stack">Midjourney · Nano Banana / Gemini · identity control</span>
-          <a class="view" href="https://drive.google.com/drive/folders/10kgNkC5WYGXVh_Ac8TdQV2BBU7TGuRiC">View 47 frames →</a>
-        </div>
-      </div>
-
-
-      <div class="work-item">
-        <div>
-          <h3>Game-Style Worlds</h3>
-          <p>Character and environment design in the register of a AAA title — spectral figures, storm-lit ridgelines, ruined cities. Built as one coherent world rather than unrelated frames.</p>
-        </div>
-        <div class="work-meta">
-          <span class="proves">Proves stylised world-building</span>
-          <span class="stack">Seedance 2.0 · Google Flow</span>
-          <a class="view" href="https://drive.google.com/drive/folders/1Ndkvmr7QDmsKSyvUbOt0MsEaO3hILVsd">View stills →</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section>
-    <h2>Pipeline</h2>
-    <dl class="caps">
-      <div class="cap-row"><dt>Direction</dt><dd>Creative vision, concept and story development, shot design, camera language, lighting and mood, storyboarding, sequence continuity</dd></div>
-      <div class="cap-row"><dt>Motion &amp; animation</dt><dd>Google Flow / Veo, Seedance 2.0, Kling, Higgsfield, Runway Gen-4, Sora, Hedra</dd></div>
-      <div class="cap-row"><dt>Photography &amp; character</dt><dd>Midjourney, Nano Banana / Gemini, DALL·E, Stable Diffusion — reference-driven design and identity control</dd></div>
-      <div class="cap-row"><dt>Music &amp; voice</dt><dd>Original songs and scores in Hindi and English (Suno, Udio), ElevenLabs voice direction</dd></div>
-      <div class="cap-row"><dt>Writing</dt><dd>Scriptwriting, narrative and world-building, ad and campaign copy, structured prompt engineering</dd></div>
-      <div class="cap-row"><dt>Post &amp; delivery</dt><dd>DaVinci Resolve, CapCut — edit, grade, titles, and delivery in every required ratio</dd></div>
-      <div class="cap-row"><dt>Current</dt><dd>AI Content &amp; Visual Specialist at Admoksh — creative direction and AI visual production across marketing, educational and cinematic work</dd></div>
-    </dl>
-  </section>
-
-  <section>
-    <h2>Working together</h2>
-    <div class="terms">
-      <div class="term">
-        <span class="k">Engagement</span>
-        <span class="v">Single project, ongoing retainer, or <b>embedded with your team</b> for the length of a campaign — whichever fits how you work.</span>
-      </div>
-      <div class="term">
-        <span class="k">Scope &amp; cost</span>
-        <span class="v"><b>Quoted to the brief.</b> Tell me the deliverables, the placement and the date, and I'll come back with a plan and a number.</span>
-      </div>
-      <div class="term">
-        <span class="k">Process</span>
-        <span class="v">Directions first, then the build. You see where it's going before the work is committed, so nothing lands as a surprise.</span>
-      </div>
-      <div class="term">
-        <span class="k">Availability</span>
-        <span class="v"><b>Open to new projects now.</b> Remote across India, and available for briefs at short notice.</span>
-      </div>
-    </div>
-  </section>
-
-  <div class="statement">
-    <p>I'd rather be judged on what I make than on what I claim.</p>
-    <p class="body">Send me a product, a script, a rough idea, or a problem you haven't solved yet — and I'll come back with directions you can actually look at. If the work is right, the rest of the conversation is easy. I'm ready to contribute to whatever you're building, and I'll give it everything I've got.</p>
-  </div>
-
-  <footer>
-    <p class="cta">Send me a brief. I'll send back something worth watching.</p>
-    <div class="reach">
-      <a href="mailto:Vyomeshsinghbisht@gmail.com">Vyomeshsinghbisht@gmail.com</a><br>
-      <a href="tel:+919058933379">+91 90589 33379</a><br>
-      <a href="https://www.linkedin.com/in/vyom004">linkedin.com/in/vyom004</a>
-    </div>
-  </footer>
-
+<div class="menu" id="menu" inert>
+  <nav aria-label="Menu">
+    <a href="#work" style="--i:0"><span>01</span>Brand films</a>
+    <a href="#stills" style="--i:1"><span>02</span>Stills</a>
+    <a href="#worlds" style="--i:2"><span>03</span>Worlds</a>
+    <a href="#archive" style="--i:3"><span>04</span>Archive</a>
+    <a href="#contact" style="--i:4"><span>05</span>Contact</a>
+  </nav>
+  <p class="menu-foot mono">Delhi NCR · Available remotely</p>
 </div>
 
+<section id="top" class="hero">
+  <div class="hero-media">
+    <video id="bg" src="media/reel.mp4" poster="media/hero.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>
+    <div class="hero-shade"></div>
+    <div class="viewfinder" aria-hidden="true">
+      <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+      <span class="rec"><b></b>REC</span>
+      <span class="tc" id="tc">00:00:00:00</span>
+      <span class="spec">24 FPS · 16:9 · Director’s reel</span>
+      <span class="cross"></span>
+    </div>
+  </div>
+
+  <div class="hero-inner">
+    <p class="tag">AI Filmmaker &amp; Creative Director</p>
+    <h1 class="hero-title" aria-label="Vyomesh Singh Bisht"><span class="ln">Vyomesh</span><span class="ln">Singh <em>Bisht</em></span></h1>
+    <div class="hero-sub">
+      <p class="rotator">I make <span class="rot"><span>brand films.</span><span>microdramas.</span><span>game cinematics.</span><span>original music.</span></span></p>
+      <button class="play magnetic" data-reel data-cursor="Play" data-strength=".25">
+        <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></i>
+        <span>Watch showreel</span><small>00:19</small>
+      </button>
+    </div>
+  </div>
+
+  <div class="hero-bar">
+    <a href="#work" class="scroll-cue"><span class="mouse"></span><small>Selected work</small></a>
+    <div class="row"><small class="hide-sm">Director’s reel</small><span class="track"><b></b></span><button id="pause" aria-label="Pause background video">Ⅱ</button></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" data-speed=".6"><span>Brand films</span><i>✦</i><span>Microdramas</span><i>✦</i><span>Game cinematics</span><i>✦</i><span>AI photography</span><i>✦</i><span>Animated series</span><i>✦</i><span>Original music</span><i>✦</i></div>
+</div>
+
+<main>
+  <section class="statement">
+    <p class="tag reveal"><span>00</span>About</p>
+    <div>
+      <p class="big-words" data-words>I write and direct <em>AI films,</em> from the first line of dialogue to the last shot. I also compose <em>original music</em> and design sound for the worlds I create.</p>
+      <ul class="disc">
+        <li class="reveal" style="--d:0"><span>01</span>Write &amp; direct</li>
+        <li class="reveal" style="--d:1"><span>02</span>AI cinematography</li>
+        <li class="reveal" style="--d:2"><span>03</span>Original music</li>
+        <li class="reveal" style="--d:3"><span>04</span>Sound design</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="work" class="sec work">
+    <div class="sec-head">
+      <div><p class="tag reveal"><span>01</span>Commercial</p><h2 class="split">Brand <em>films.</em></h2></div>
+      <a class="more reveal" href="https://drive.google.com/drive/folders/1flmjZUaCJyvQd__WQRTTTPNYGkefBwsJ" target="_blank" rel="noopener">All advertising work <span class="arr">↗</span></a>
+    </div>
+    <div class="films">
+      <a class="card" href="https://drive.google.com/file/d/16MazOVZ1NjciZl3zic9YJ3F7FKCap1Ru/view?usp=drivesdk" target="_blank" rel="noopener" data-cursor="Play">
+        <div class="card-media reveal-img"><div class="pan" data-speed=".07"><img src="media/gold.jpg" alt=""></div></div>
+        <div class="card-info"><span class="num">01</span><div><small>Product campaign</small><h3>Evie Turmeric</h3></div><span class="arrow">↗</span></div>
+      </a>
+      <a class="card" href="https://drive.google.com/file/d/1Un7Bp1a6Ra0SDtcD1lNvFj64AVeOlj0B/view?usp=drivesdk" target="_blank" rel="noopener" data-cursor="Play">
+        <div class="card-media reveal-img"><div class="pan" data-speed=".07"><img src="media/scent.jpg" alt=""></div></div>
+        <div class="card-info"><span class="num">02</span><div><small>Fragrance film</small><h3>Perfume</h3></div><span class="arrow">↗</span></div>
+      </a>
+      <a class="card" href="https://drive.google.com/file/d/1OgmDcKYhU0PZsxZjG8FvkGwCm-OzFe9l/view?usp=drivesdk" target="_blank" rel="noopener" data-cursor="Play">
+        <div class="card-media reveal-img"><div class="pan" data-speed=".07"><img src="media/film.jpg" alt=""></div></div>
+        <div class="card-info"><span class="num">03</span><div><small>Filmmaking promo</small><h3>You Provide, I Create</h3></div><span class="arrow">↗</span></div>
+      </a>
+    </div>
+    <div class="clients reveal">
+      <small>Selected brands</small><b>Evie Turmeric</b><b>Masterji Classes</b><b>Red Rooster</b><b>Studioverse</b>
+    </div>
+  </section>
+
+  <section id="stills" class="sec stills">
+    <div class="sec-head">
+      <div><p class="tag reveal"><span>02</span>AI photography</p><h2 class="split">Character <em>studies.</em></h2></div>
+      <a class="more reveal" href="https://drive.google.com/drive/folders/10kgNkC5WYGXVh_Ac8TdQV2BBU7TGuRiC" target="_blank" rel="noopener">Explore the portrait series <span class="arr">↗</span></a>
+    </div>
+    <div class="grid">
+      <button class="reveal-img" data-speed=".05" data-cursor="View"><img loading="lazy" src="media/64.webp" alt="Boxer under gym lights"><span>Boxer under gym lights</span></button>
+      <button class="reveal-img" data-speed="-.04" data-cursor="View"><img loading="lazy" src="media/38.webp" alt="Rider at sunset"><span>Rider at sunset</span></button>
+      <button class="reveal-img" data-speed=".08" data-cursor="View"><img loading="lazy" src="media/7.webp" alt="Kimono in a forest"><span>Kimono in a forest</span></button>
+      <button class="reveal-img" data-speed="-.02" data-cursor="View"><img loading="lazy" src="media/19.webp" alt="Portrait with jewelry"><span>Portrait with jewelry</span></button>
+    </div>
+  </section>
+
+  <section id="worlds" class="worlds">
+    <div class="sec-head">
+      <div><p class="tag reveal"><span>03</span>Game cinematics</p><h2 class="split">One face, <em>four worlds.</em></h2></div>
+      <p class="lede reveal">How much of a character can you change with light? Follow the same face from a candlelit room to a forest where the figure itself becomes the light.</p>
+    </div>
+    <div class="pin">
+      <div class="pin-stage">
+        <div class="frames">
+          <img src="media/world0.webp" alt="A weathered man seated by lantern light" data-title="Lantern light" style="--cx:62%;--cy:72%">
+          <img src="media/world1.webp" alt="Sunset over a mountain ridge" data-title="On the ridge" style="--cx:82%;--cy:28%">
+          <img src="media/world2.webp" alt="A man walking through a neon-lit street" data-title="After midnight" style="--cx:50%;--cy:32%">
+          <img src="media/world6.webp" alt="A luminous figure in a misty forest" data-title="The apparition" style="--cx:56%;--cy:48%">
+          <div class="frames-shade"></div>
+          <div class="w-meta">
+            <p class="mono"><span class="w-idx">01</span> / 04 · Same face, new light</p>
+            <div class="w-title-wrap"><h3 class="w-title" aria-live="polite">Lantern light</h3></div>
+          </div>
+          <div class="w-ctrl">
+            <div class="segs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="row"><button id="prev" class="round" aria-label="Previous frame">←</button><button id="next" class="round" aria-label="Next frame">→</button></div>
+          </div>
+        </div>
+        <p class="pin-hint mono">Scroll to change the light</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive" class="sec archive">
+    <div class="sec-head">
+      <div><p class="tag reveal"><span>04</span>Archive</p><h2 class="split">Beyond the <em>brief.</em></h2></div>
+    </div>
+    <div class="list">
+      <a class="reveal" style="--d:0" href="https://drive.google.com/drive/folders/1Rrq6oqaOEYm2iJNxY71K_y3uWiX1r3JE" target="_blank" rel="noopener"><span class="n">01</span><h3>Microdramas</h3><p>Selections from 100+ episodes</p><span class="go">↗</span></a>
+      <a class="reveal" style="--d:1" href="https://drive.google.com/drive/folders/1nv0CNrIMucq8w8eJgaN8KOoxYpbdyAeI" target="_blank" rel="noopener"><span class="n">02</span><h3>The Midnight Bar</h3><p>Animated series · Episodes</p><span class="go">↗</span></a>
+      <a class="reveal" style="--d:2" href="https://drive.google.com/drive/folders/1zkDEwefroAB5QaFKWiOm-DvHCNZ2brmz" target="_blank" rel="noopener"><span class="n">03</span><h3>60-Day Favor</h3><p>Animated series · Episodes</p><span class="go">↗</span></a>
+      <a class="reveal" style="--d:3" href="https://drive.google.com/file/d/1bDJES2Ps_BgKwtTGFyM54RBpMEboUkM6/view?usp=drivesdk" target="_blank" rel="noopener"><span class="n">04</span><h3>Studioverse</h3><p>Vertical campaign · 15 seconds</p><span class="go">↗</span></a>
+      <a class="reveal" style="--d:4" href="https://drive.google.com/drive/folders/1iCkxv7xiySloLws-HSjxq3V-Nl-3YXwY" target="_blank" rel="noopener"><span class="n">05</span><h3>Cinematic shorts</h3><p>Destiny · Under the Wolf Moon · The Better Angle</p><span class="go">↗</span></a>
+      <a class="reveal" style="--d:5" href="https://drive.google.com/drive/folders/1Ndkvmr7QDmsKSyvUbOt0MsEaO3hILVsd" target="_blank" rel="noopener"><span class="n">06</span><h3>Game cinematics</h3><p>Stills from imagined worlds</p><span class="go">↗</span></a>
+      <a class="reveal" style="--d:6" href="https://drive.google.com/drive/folders/1AkJ2hSI7Y7CJeyBXRdclUtMKNr-F_I7k" target="_blank" rel="noopener"><span class="n">07</span><h3>Original music</h3><p>Hindi and English songs &amp; scores</p><span class="go">↗</span></a>
+    </div>
+  </section>
+</main>
+
+<footer id="contact" class="contact">
+  <p class="tag reveal"><span>05</span>Delhi NCR · Available remotely</p>
+  <h2 class="split">Let’s make <em>a film.</em></h2>
+  <div class="contact-grid">
+    <p class="reveal">Brand films, microdramas, animated series, game cinematics and original music. Tell me what you’re making, and I’ll take it from the first line of dialogue to the last shot.</p>
+    <div class="cta reveal">
+      <a class="btn primary magnetic" href="mailto:vyomeshsinghbisht@gmail.com" data-strength=".2"><span>Email me</span> <span>→</span></a>
+      <button class="btn magnetic" id="copy" data-copy="vyomeshsinghbisht@gmail.com" data-strength=".2"><span>Copy email</span></button>
+      <a class="btn magnetic" href="https://www.linkedin.com/in/vyom004" target="_blank" rel="noopener" data-strength=".2"><span>LinkedIn ↗</span></a>
+    </div>
+  </div>
+  <div class="contact-lines reveal">
+    <a href="mailto:vyomeshsinghbisht@gmail.com">vyomeshsinghbisht@gmail.com</a>
+    <a href="tel:+919058933379">+91 90589 33379</a>
+  </div>
+  <div class="marquee foot-marquee" aria-hidden="true">
+    <div class="marquee-track" data-speed=".45" data-dir="right"><span>Let’s make a film</span><i>✦</i><span>Available remotely</span><i>✦</i></div>
+  </div>
+  <div class="meta-row mono">
+    <span>© <span id="year">2026</span> Vyomesh Singh Bisht</span>
+    <span>Delhi NCR · <span id="clock">IST</span></span>
+    <a href="#top" class="to-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-label="Portfolio viewer">
+  <button class="v-close round" aria-label="Close viewer">×</button>
+  <button class="v-prev round" aria-label="Previous image">←</button>
+  <img class="v-img" alt="" hidden>
+  <video class="v-vid" controls playsinline hidden></video>
+  <button class="v-next round" aria-label="Next image">→</button>
+  <p class="v-cap mono"></p>
+</dialog>
 </body>
 </html>
